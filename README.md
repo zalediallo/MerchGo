@@ -2,7 +2,7 @@
 
 Plateforme collaborative de gestion des opérations de merchandising
 
-**Dossier de projet entrepreneurial, fonctionnel et technique**
+**Dossier de projet entrepreneurial, fonctionnel et technique**<br>
 Porteur du projet : Mohamet Ba, Mamadou Saliou Diallo<br>
 Marché initial : Québec, Canada<br>
 Partenaires potentiels : Umanico et Coca-Cola<br>
