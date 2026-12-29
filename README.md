@@ -1,696 +1,390 @@
-# MERCHGO TECHNOLOGIES
+# MerchGo Technologies
 
-### Plateforme intelligente de centralisation et de gestion des opérations de merchandising
+Plateforme collaborative de gestion des opérations de merchandising
 
-**Porteur du projet :** Mohameth Ba, Mamadou Saliou Diallo 
-**Secteur :** Technologies, SaaS B2B, intelligence artificielle et grande distribution  
-**Zone de lancement :** Québec, Canada  
-**Partenaire potentiel :** Umanico  
-**Statut :** Projet en phase de conception et de validation
+**Dossier de projet entrepreneurial, fonctionnel et technique**
 
----
+Porteur du projet : Mamadou Saliou Diallo
 
-## 1. Résumé exécutif
+Marché initial : Québec, Canada
 
-MerchGo Technologies est un projet de création d'une entreprise technologique spécialisée dans la digitalisation, la centralisation et l'automatisation des opérations de merchandising dans le secteur de la grande distribution.
+Partenaires potentiels : Umanico et Coca-Cola
 
-Le projet vise à développer une plateforme numérique permettant aux agences de placement, aux entreprises de merchandising, aux marques et aux distributeurs de gérer efficacement leurs équipes sur le terrain.
+Version 1.0 — 29 décembre 2026
 
-La solution regroupera, au sein d'un environnement unique, les fonctionnalités de pointage, de suivi du kilométrage, de planification, de communication interne, de gestion photographique, de supervision et de production de rapports.
+Statut : conception et validation des besoins
 
-Dans un premier temps, MerchGo Technologies ambitionne d'établir une collaboration avec Umanico afin de répondre aux besoins opérationnels de ses équipes de merchandising, notamment celles intervenant pour Coca-Cola.
+*Document de travail interne — aucun partenariat confirmé*
 
-À long terme, l'entreprise souhaite commercialiser sa solution auprès d'autres organisations au Québec, puis étendre ses activités à l'ensemble du Canada.
+## Sommaire et guide de lecture
+1. Résumé exécutif et positionnement
+2. Analyse de l’existant (AS-IS)
+3. Acteurs, responsabilités et collaboration
+4. Processus cible et règles de planification
+5. Gestion des routes, services et importations
+6. Application terrain : visites et communication
+7. Administration : temps, déplacements et dépenses
+8. Disponibilités, formation et qualité
+9. Architecture technique et modèle de données
+10. Sécurité, confidentialité et fiabilité
+11. Modèle économique et budget
+12. Feuille de route MVP et critères de recette
+13. Partenariat pilote, indicateurs et risques
+14. Questions ouvertes, sources et prochaines étapes
 
-## 2. Contexte et justification du projet
+### Convention de lecture
 
-Le secteur du merchandising joue un rôle essentiel dans la distribution des produits de consommation. Les marchandiseurs assurent quotidiennement le réapprovisionnement des rayons, la rotation des produits, le respect des planogrammes, l'installation des promotions et la vérification de la disponibilité des produits dans les points de vente.
+| **Statut**    | **Signification**                                                                                                                                              |
+|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Confirmé (C)  | Déclaré par le porteur du projet au sujet de son équipe actuelle, ou observé dans les extraits Excel déjà analysés. Ne constitue pas un audit de l’entreprise. |
+| Proposé (P)   | Choix fonctionnel, technique ou commercial pour la future plateforme, à valider.                                                                               |
+| Hypothèse (H) | Information incertaine ou estimation à vérifier avant toute décision.                                                                                          |
 
-La gestion de ces équipes nécessite une coordination importante entre les travailleurs, les superviseurs, les agences et les entreprises clientes.
+## 1. Résumé exécutif et positionnement
 
-Dans le cadre de mon expérience professionnelle comme marchandiseur chez Coca-Cola par l'intermédiaire d'Umanico, j'ai constaté que certaines opérations quotidiennes reposent sur plusieurs applications distinctes.
+MerchGo Technologies est un projet de logiciel SaaS B2B spécialisé dans la gestion des équipes de merchandising. Son objectif est de réunir dans une même plateforme les opérations aujourd’hui réparties entre Excel, WhatsApp, TripLog et les courriels de justificatifs. Le projet vise d’abord à accompagner les agences et leurs clients, non à recruter ou placer du personnel.
 
-Notamment :
+Le premier cas d’usage envisagé est la collaboration entre Umanico, employeur des marchandiseurs, et Coca-Cola, dont le Sales Executive organise les interventions sur le terrain. Une application mobile permettra aux marchandiseurs de travailler avec un planning unique, tandis que des portails web distincts faciliteront le suivi opérationnel et administratif.
 
-- TripLog pour le pointage des heures de travail et le suivi du kilométrage.
-- WhatsApp pour la communication entre les travailleurs et les superviseurs.
-- WhatsApp pour la transmission des photos des interventions réalisées dans les magasins.
+### Proposition de valeur (P)
 
-Cette fragmentation des outils représente une opportunité de développement d'une solution technologique spécialisée, capable de réunir ces différentes fonctionnalités dans une plateforme unique.
+- Pour le Sales Executive : préparer et publier le planning ordonné, suivre les visites, modifier les affectations et retrouver les photos par magasin.
 
-## 3. Problématique
+- Pour le représentant : consulter sa route, soumettre les besoins OVER et commenter les anomalies photographiques.
 
-L'utilisation de plusieurs applications indépendantes peut engendrer des difficultés dans la gestion quotidienne des opérations de merchandising.
+- Pour le marchandiseur : accéder aux magasins et aux collègues affectés, communiquer, déclarer IN/OUT, pointer, suivre le kilométrage et transmettre les justificatifs.
 
-Les principales problématiques identifiées ou à valider sont les suivantes :
+- Pour Umanico : consolider les données nécessaires à la préparation de la paie et aux remboursements, sans remplacer nécessairement son logiciel de paie.
 
-- Dispersion des données opérationnelles entre plusieurs applications.
-- Difficulté à centraliser les heures de travail et les déplacements professionnels.
-- Difficulté à retrouver et à organiser les photos des interventions.
-- Absence de lien systématique entre les photos, les missions, les magasins et les travailleurs.
-- Multiplication des canaux de communication.
-- Temps administratif consacré à la consolidation des informations.
-- Difficulté à produire des rapports opérationnels centralisés.
-- Visibilité potentiellement limitée sur l'état des interventions.
-- Difficulté à automatiser les processus à partir de données dispersées.
+### Vision et périmètre
 
-La problématique centrale du projet est donc la suivante :
+La priorité est un logiciel de gestion opérationnelle fiable, commercialisable auprès de différentes organisations. Les recommandations intelligentes, l’OCR avancé et la vision par ordinateur viendront progressivement. La marketplace de merchandising à la demande, envisagée à plus long terme, ne fait pas partie du MVP et dépendra des engagements commerciaux.
 
-**Comment concevoir une plateforme numérique centralisée permettant d'améliorer la gestion, la coordination, la traçabilité et la performance des équipes de merchandising sur le terrain ?**
+### Profil du porteur
 
-## 4. Présentation de la solution proposée
+Mamadou Saliou Diallo associe une formation de maîtrise en informatique à l’Université de Montréal, des compétences en Python, traitement documentaire, IA et cloud, et une expérience de terrain en merchandising chez Coca-Cola via Umanico. Cette connaissance du métier motive la conception du produit.
 
-MerchGo Technologies propose de développer une plateforme SaaS B2B accessible depuis une application mobile et une interface web.
+## 2. Analyse de l’existant (AS-IS)
 
-Cette plateforme permettra aux entreprises de gérer l'ensemble de leurs opérations de merchandising à partir d'un environnement numérique centralisé.
+Les observations suivantes proviennent des échanges avec le porteur et des extraits Excel analysés précédemment. Elles concernent son contexte de travail ; leur généralisation à toutes les équipes d’Umanico ou de Coca-Cola n’est pas établie.
 
-La solution reposera sur trois interfaces principales :
+| **Canal actuel (C)** | **Usage observé**                                                                              | **Limite potentielle (H)**                                        |
+|----------------------|------------------------------------------------------------------------------------------------|-------------------------------------------------------------------|
+| Excel quotidien      | Planning par travailleur, magasins dans l’ordre, indicateur OVER ou heure de livraison.        | Relecture manuelle et mise à jour difficile en cas de changement. |
+| Alpha List Excel     | Liste logistique de livraisons, magasins, heures d’arrivée et indicateurs de volume.           | Rapprochement des fichiers et estimation de charge à valider.     |
+| WhatsApp             | Communauté par route/représentant ; groupe par magasin ; messages IN/OUT, photos et consignes. | Historique dispersé entre groupes et données de pointage.         |
+| TripLog              | Punch In au premier magasin, Punch Out journalier, pause en commentaire, GPS entre magasins.   | Données séparées des visites et photos.                           |
+| Courriel             | Envoi des tickets de stationnement au responsable de la paie Umanico.                          | Suivi des justificatifs distinct de la feuille de temps.          |
 
-### 4.1. Application mobile pour les marchandiseurs
+### Données Excel déjà observées (C)
 
-L'application permettra aux travailleurs de :
+« Horaire 29 dec .xlsx » : feuilles HORAIRE WILSON HCG (planning) et DISPONIBILITÉ EMPLOYÉ (jours, ville et indications d’absence). « Copie de Montreal Alpha List Dec 29 BK.xlsx » : 167 lignes de commandes, 155 identifiants de clients distincts et 26 Tour ID, selon l’analyse antérieure. Les champs Dlv.Cube et \#SKU sont présents, mais leurs unités et leur sens exact restent à confirmer.
 
-- Consulter leurs horaires et leurs missions.
-- Consulter les instructions relatives aux magasins.
-- Enregistrer leurs heures de travail.
-- Enregistrer leurs déplacements professionnels.
-- Prendre et transmettre des photos avant et après intervention.
-- Communiquer avec leurs superviseurs.
-- Signaler des ruptures de stock et des incidents.
-- Consulter leur historique d'interventions.
-- Soumettre leurs rapports de fin de mission.
+Pour deux magasins communs, l’heure Alpha List et l’heure du planning différaient (10 h 16 contre 11 h 15 ; 11 h 38 contre 13 h 00). Cela ne prouve pas une marge de sécurité : la cause reste à vérifier. Les identités, contacts et données détaillées des fichiers ne sont pas reproduits ici.
 
-### 4.2. Portail web pour les superviseurs
+## 3. Acteurs, responsabilités et collaboration
 
-Le portail permettra aux superviseurs de :
+| **Acteur**                | **Responsabilité observée (C)**                                                                               | **Accès cible (P)**                                                               |
+|---------------------------|---------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
+| Umanico                   | Employeur ; récupère heures et km TripLog pour la paie ; reçoit les tickets par mail.                         | Dossiers, feuilles de temps, km, frais, exports et accès opérationnel autorisé.   |
+| Sales Executive Coca-Cola | Crée communautés/routes et groupes magasins ; planifie, affecte, ordonne, réoriente et organise la formation. | Gestion opérationnelle de son périmètre, publication et incidents.                |
+| Représentant Coca-Cola    | Route commerciale ; transmet les besoins OVER ; intervient sur les anomalies selon le contexte.               | Magasins de sa route, demandes OVER, photos et commentaires.                      |
+| Marchandiseur Umanico     | Exécute les services, suit l’ordre, déclare IN/OUT, photos, pointage, pauses, km et tickets.                  | Planning individuel et collectif autorisé, interventions et données personnelles. |
+| MerchGo Technologies      | Futur fournisseur SaaS, sans partenariat conclu.                                                              | Administration technique limitée, support et maintenance sous contrôle.           |
 
-- Gérer les équipes de marchandiseurs.
-- Créer et attribuer les missions.
-- Planifier les horaires de travail.
-- Suivre l'avancement des interventions.
-- Consulter et valider les heures travaillées.
-- Vérifier les déplacements professionnels.
-- Consulter et organiser les photos.
-- Communiquer avec les équipes.
-- Générer des rapports opérationnels.
-- Analyser les indicateurs de performance.
+### Collaboration interentreprises (P)
 
-### 4.3. Portail pour les entreprises clientes
+Les deux organisations disposent d’espaces distincts. Une relation de partenariat autorisée relie les utilisateurs et données nécessaires à une équipe ou un contrat. Le Sales Executive n’accède pas par défaut aux salaires, aux justificatifs de remboursement ni aux données RH sensibles ; Umanico ne reçoit que les informations opérationnelles nécessaires et autorisées.
 
-Dans une phase ultérieure, les marques et les entreprises clientes pourront disposer d'un accès sécurisé leur permettant de :
+Une route commerciale est un ensemble de magasins associé à un représentant. Elle ne doit pas être confondue avec une tournée de livraison (Tour ID) ou le parcours quotidien ordonné d’un marchandiseur.
 
-- Consulter les interventions réalisées pour leurs produits.
-- Vérifier les photos des rayons.
-- Consulter les rapports de merchandising.
-- Suivre la couverture de leurs points de vente.
-- Identifier les ruptures de stock signalées.
-- Consulter les indicateurs de conformité des planogrammes.
+### Décision structurante
 
-Cet accès sera soumis aux autorisations et aux accords commerciaux des agences partenaires.
+Le Sales Executive conserve la décision finale pour les affectations, l’ordre des visites, les changements en journée et la formation. Le logiciel n’impose ni créneaux horaires de merchandising ni affectation automatique dans le MVP.
 
-## 5. Objectifs du projet
+## 4. Processus cible et règles de planification
 
-### 5.1. Objectif général
+### Préparation quotidienne (P)
 
-Développer une solution technologique centralisée permettant d'optimiser la gestion des opérations de merchandising et d'améliorer la coordination entre les travailleurs, les superviseurs et les entreprises clientes.
+- Importer le planning Excel existant et, si utile, l’Alpha List ; contrôler les correspondances, les doublons et les lignes ambiguës.
 
-### 5.2. Objectifs spécifiques
+- Consulter les demandes OVER des représentants et les disponibilités calculées à partir des jours habituels et exceptions.
 
-- Centraliser les données opérationnelles dans une plateforme unique.
-- Simplifier le pointage des heures de travail.
-- Automatiser le suivi du kilométrage professionnel.
-- Améliorer la traçabilité des interventions.
-- Structurer la gestion des photos prises en magasin.
-- Faciliter la communication entre les équipes.
-- Réduire les tâches administratives répétitives.
-- Automatiser la production des rapports.
-- Améliorer la visibilité sur les opérations.
-- Intégrer progressivement des fonctionnalités d'intelligence artificielle.
-- Développer une solution commercialisable auprès de plusieurs entreprises.
+- Créer ou modifier les affectations ; indiquer l’ordre individuel des magasins et le service.
 
-## 6. Modules fonctionnels
+- Vérifier les conflits et publier le planning. Chaque travailleur reçoit une notification et consulte son parcours, ses collègues et leurs affectations autorisées.
 
-### 6.1. Gestion des utilisateurs et des organisations
+### Règles métier confirmées
 
-Ce module permettra de gérer les comptes des entreprises, des superviseurs, des marchandiseurs et des administrateurs.
+| **ID** | **Règle**                                                                                                                                        |
+|--------|--------------------------------------------------------------------------------------------------------------------------------------------------|
+| R01    | Planning quotidien défini et publié actuellement via Excel par le Sales Executive ; ordre des lignes à respecter.                                |
+| R02    | Deux à trois magasins par jour en général, sans plafond obligatoire indiqué.                                                                     |
+| R03    | Plusieurs travailleurs peuvent intervenir au même magasin ; chacun peut avoir plusieurs magasins et connaître les affectations de ses collègues. |
+| R04    | L’heure de livraison est une information logistique, distincte de l’heure réelle IN/OUT ; aucun créneau de travail proposé ou imposé.            |
+| R05    | Le Sales Executive décide des changements ; les collègues ne réordonnent pas eux-mêmes le parcours.                                              |
+| R06    | Un service OVER ne nécessite pas de livraison ; le représentant transmet le besoin au Sales Executive.                                           |
 
-Chaque utilisateur disposera de droits d'accès adaptés à ses responsabilités.
+### Exemple fictif d’affectation
 
-La plateforme reposera sur une architecture multi-tenant permettant à plusieurs entreprises d'utiliser le logiciel tout en conservant leurs données isolées.
+| **Ordre** | **Magasin / type**   | **Livraison**  | **Équipe**          |
+|-----------|----------------------|----------------|---------------------|
+| 1         | Magasin A / OVER     | Sans livraison | Mamadou, collègue A |
+| 2         | Magasin B / Delivery | 11 h 15        | Mamadou, collègue B |
+| 3         | Magasin C / Delivery | 13 h 00        | Mamadou, collègue A |
 
-### 6.2. Gestion du pointage
+## 5. Gestion des routes, services et importations
 
-Le module de pointage permettra d'enregistrer :
+| **Module (P)**                | **Fonctionnalités essentielles**                                                                                                               |
+|-------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
+| Organisations et utilisateurs | Invitations, rôles, relations Umanico–Coca-Cola, équipes et périmètres.                                                                        |
+| Routes et magasins            | Répertoire, identifiant stable, adresse, association route–magasin, espace de discussion, documents et historique.                             |
+| Delivery                      | Service de mise en rayon des produits nouvellement livrés ; heure prévue et données de livraison disponibles.                                  |
+| OVER                          | Réapprovisionnement depuis la réserve, indépendamment d’une livraison. Demande par représentant ; décision et affectation par Sales Executive. |
+| Planning collaboratif         | Vue par travailleur, par magasin et par équipe ; ordre individuel ; brouillons, publication, notifications et versions.                        |
+| Import Excel                  | Lecture des deux formats, prévisualisation, rapprochement, réconciliation et validation avant écriture.                                        |
 
-- Le début et la fin de la journée de travail.
-- L'arrivée et le départ de chaque magasin.
-- Les pauses.
-- Les heures travaillées par mission.
-- Les demandes de correction des heures.
-- La validation des feuilles de temps par les superviseurs.
+### Flux d’import et qualité des données (P)
 
-Les informations pourront être exportées vers les systèmes de gestion de la paie.
+L’import Alpha List conserve les identifiants logistiques, le client, l’adresse, l’heure d’arrivée et les valeurs Dlv.Cube / \#SKU sans les interpréter prématurément. Le planning utilise l’ordre des magasins pour chaque personne et distingue OVER d’une heure de livraison.
 
-### 6.3. Gestion du kilométrage
+Le parseur doit gérer cellules fusionnées, blocs de travailleurs, congés, valeurs vides, variations orthographiques, identifiants avec zéros initiaux et formats horaires. Le rapprochement privilégie un identifiant magasin stable ; une correspondance ambiguë est proposée à l’utilisateur plutôt que fusionnée automatiquement. Conserver la date, la version source, les erreurs et le résultat de l’import ; réimporter sans doublons.
 
-Ce module permettra de suivre les déplacements professionnels des marchandiseurs.
+### Demandes OVER (P)
 
-Les fonctionnalités comprendront :
+Le représentant soumet une demande depuis son magasin : date souhaitée, commentaire et priorité facultative. Le Sales Executive peut la retenir, la reporter ou la refuser puis affecter une équipe. Les statuts de demande, du service et de la visite individuelle sont distincts.
 
-- L'enregistrement des trajets professionnels.
-- Le calcul des distances parcourues.
-- L'association des déplacements aux missions.
-- Le calcul des indemnités kilométriques selon les politiques de l'employeur.
-- La génération des rapports de déplacement.
-- La validation des demandes de remboursement.
+## 6. Application terrain : visites et communication
 
-La collecte des données de localisation sera limitée aux besoins professionnels autorisés.
+### Parcours quotidien (C → P)
 
-### 6.4. Gestion des missions et des horaires
+Le travailleur pointe au premier magasin puis signale IN et OUT dans chaque groupe. MerchGo propose un premier IN pouvant déclencher le Punch In après confirmation ; le pointage journalier reste indépendant des visites. À chaque magasin, le travailleur effectue IN, réalise le service, transmet les photos, puis OUT. En fin de journée, il déclare sa pause et clôture son Punch Out.
 
-Les superviseurs pourront créer des missions en précisant le magasin, le client, les horaires, les tâches à effectuer et les instructions particulières.
+| **Module**            | **Comportement cible (P)**                                                                                                                                  |
+|-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Visites individuelles | Enregistrer IN/OUT horodatés, durée de présence, événements de discussion et état de visite. Autoriser un retour ultérieur sans écraser la première visite. |
+| Messagerie            | Espace par route (annonces) et par magasin (messages, photos, documents, consignes). Notifications ciblées et recherche.                                    |
+| Photos                | Envoi multiple depuis caméra ou galerie ; catégories rayon après remplissage et réserve ; association automatique à magasin, service, visite, auteur, date. |
+| Incidents             | Signalement de livraison absente/retardée ; possibilité d’appeler ; instruction du Sales Executive, notification et accusé de lecture.                      |
+| Planning dynamique    | Réordonner, ajouter, reporter ou annuler une affectation après publication ; conserver l’ancienne version et les données déjà enregistrées.                 |
 
-Les marchandiseurs recevront automatiquement leurs missions et les notifications associées.
+### Scénario de livraison non effectuée
 
-Le système permettra également de gérer les modifications d'horaires, les absences, les remplacements et les missions récurrentes.
+Le marchandiseur arrive et constate l’absence de livraison. Il signale l’incident ou appelle le Sales Executive. Ce dernier lui communique la conduite à tenir, éventuellement en amont via une notification. Dans MerchGo, le responsable peut modifier le parcours et notifier uniquement les personnes concernées. L’attente, la visite et les déplacements réellement effectués restent enregistrés ; aucune annulation ne supprime leurs traces.
 
-### 6.5. Gestion photographique
+### Critères de réussite
 
-Ce module permettra de centraliser les photos prises pendant les interventions.
+Un travailleur voit le dernier planning publié et ses collègues ; les équipes voient les événements IN/OUT autorisés sans géolocalisation permanente ; aucune perte de photo en cas de réseau faible ; toute réaffectation conserve son auteur et son heure.
 
-Chaque photo sera associée à :
+## 7. Administration : temps, déplacements et dépenses
 
-- Un travailleur.
-- Une mission.
-- Un magasin.
-- Une entreprise cliente.
-- Une date et une heure.
-- Un type d'intervention.
-- Un statut de validation.
+| **Module**          | **Règles confirmées et proposition**                                                                                                                                      |
+|---------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Pointage journalier | C : Punch In au premier magasin et Punch Out en fin de journée. P : session horodatée, corrections tracées, aperçu de la feuille de temps.                                |
+| Pauses              | C : commentaire au Punch Out. P : durée structurée et commentaire ; règles de déduction/rémunération configurées après validation Umanico.                                |
+| Kilométrage GPS     | C : TripLog détecte automatiquement ; uniquement entre magasins, hors domicile. P : mesurer les trajets admissibles, les associer à OUT/IN, gérer détours et corrections. |
+| Stationnement       | C : ticket envoyé par mail au responsable de la paie. P : photo/PDF, montant, date, magasin, justificatif, statut et vérification.                                        |
+| OCR                 | P : préremplir date/montant/fournisseur du reçu ; correction par le travailleur ; validation humaine et détection des doublons.                                           |
+| Préparation paie    | C : Umanico récupère directement temps et km dans TripLog. P : rapports journaliers/hebdomadaires, validation, CSV/Excel et intégration ultérieure au système existant.   |
 
-Les superviseurs pourront rechercher, filtrer, comparer et valider les photos sans parcourir plusieurs conversations de messagerie.
+### Illustration journalière (P)
 
-### 6.6. Communication interne
+| **Donnée**                       | **Exemple fictif**                    |
+|----------------------------------|---------------------------------------|
+| Punch In / Punch Out             | 08 h 00 / 16 h 30                     |
+| Durée brute / pause déclarée     | 8 h 30 / 30 min                       |
+| Temps net estimatif              | 8 h 00, si la pause est non rémunérée |
+| Visites / kilomètres admissibles | 3 magasins / 17 km                    |
+| Stationnement                    | 8,50 \$ CAD ; justificatif soumis     |
 
-La plateforme intégrera une messagerie professionnelle permettant :
+Le trajet du domicile au premier magasin et le retour après le dernier magasin sont exclus. L’arrêt GPS doit notamment être possible avant le trajet personnel. Aucun salaire net ni paiement automatique ne sera généré dans le MVP. Les taux, périodes de paie, heures supplémentaires et règles d’attente restent à convenir.
 
-- Les conversations individuelles.
-- Les groupes de travail.
-- Les communications par équipe.
-- Les conversations associées aux missions.
-- Le partage de documents et de planogrammes.
-- Les annonces des superviseurs.
-- Les notifications importantes.
+## 8. Disponibilités, formation et qualité
 
-Cette fonctionnalité permettra de structurer et de centraliser les échanges professionnels.
+### Disponibilités et intégration
 
-### 6.7. Gestion des incidents
+- C : les jours habituels sont proposés lors de l’entretien ; le travailleur avise le responsable une semaine avant une indisponibilité.
 
-Les marchandiseurs pourront signaler directement depuis l'application :
+- P : enregistrer un horaire hebdomadaire récurrent et les exceptions datées ; avertir en cas de préavis court sans bloquer maladie ou urgence ; exposer seulement la disponibilité nécessaire aux responsables.
 
-- Les ruptures de stock.
-- Les retards de livraison.
-- Les produits endommagés.
-- Les problèmes d'accès aux magasins.
-- Les anomalies de prix.
-- Les difficultés liées aux planogrammes.
-- Les problèmes techniques ou opérationnels.
+- C : le Sales Executive associe un nouveau marchandiseur à un collègue expérimenté pendant une durée précise.
 
-Les superviseurs pourront suivre le traitement de chaque incident jusqu'à sa résolution.
+- P : configuration formateur/apprenant et période ; proposer un parcours commun, synchroniser les changements après validation ; conserver pointage, frais et km individuels. La checklist de compétences et la confirmation de fin de formation sont facultatives.
 
-### 6.8. Rapports et tableaux de bord
+### Contrôle qualité par exception
 
-Le système générera automatiquement des rapports à partir des informations enregistrées pendant les missions.
+C : les responsables interviennent lorsqu’ils constatent des anomalies dans les photos ; aucune validation systématique de chaque intervention n’a été décrite.
 
-Les tableaux de bord présenteront notamment :
+P : commentaire lié à une photo, annotation facultative de la zone concernée, catégorie d’anomalie, instruction de correction et suivi des signalements. Un OUT peut terminer une visite même si une anomalie reste ouverte ; absence de signalement ne vaut pas certification de qualité.
 
-- Le nombre de travailleurs actifs.
-- Le nombre de magasins visités.
-- Les heures travaillées.
-- Les distances parcourues.
-- Le taux de réalisation des missions.
-- Les interventions en retard.
-- Les incidents signalés.
-- Les photos transmises.
-- Les coûts opérationnels disponibles.
+### Intelligence artificielle progressive (P)
 
-Les rapports pourront être exportés aux formats PDF et Excel.
+| **Capacité**               | **Approche et garde-fou**                                                                                                                                     |
+|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Vision des rayons/réserves | Détection de produits et espaces vides ; comparaison à un planogramme autorisé. Ne pas déduire le stock total ou la faute d’un travailleur d’une photo seule. |
+| Charge de travail          | H : dépend notamment du volume livré. Confirmer les unités et règles ; collecter les heures-personnes et distinguer attente/présence/productivité.            |
+| Optimisation et assistant  | OR-Tools pour contraintes, modèles de régression si données suffisantes, assistant de reporting et recherche avec droits d’accès ; décision finale humaine.   |
 
-## 7. Intégration de l'intelligence artificielle
+## 9. Architecture technique et modèle de données
 
-L'intelligence artificielle constituera un axe stratégique de différenciation de MerchGo Technologies.
+Proposition : architecture modulaire, multi-tenant et collaborative. Le MVP privilégie un monolithe modulaire plutôt que des microservices prématurés. Les versions et fournisseurs restent à choisir après le cadrage des intégrations.
 
-Son intégration sera progressive, après la validation des fonctionnalités essentielles et la constitution de données fiables.
+| **Couche**          | **Choix proposé**                                                                                             |
+|---------------------|---------------------------------------------------------------------------------------------------------------|
+| Mobile              | React Native / Expo : Android et iOS, mode hors connexion SQLite, caméra, notifications et GPS.               |
+| Web                 | Next.js / TypeScript : portails Sales Executive, représentant, Umanico et administration technique.           |
+| API et données      | FastAPI / Python ; PostgreSQL (Supabase), PostGIS si besoin ; Supabase Auth et Realtime.                      |
+| Photos et documents | Stockage objets privé (Supabase Storage ou Google Cloud Storage), URL temporaires et compression.             |
+| Intégrations        | Import XLSX Python (openpyxl), exports CSV/XLSX, API de paie si autorisée ; cartographie et OCR selon budget. |
+| Exploitation        | Docker, Google Cloud Run, GitHub Actions, Pytest, tests de bout en bout ; journaux, métriques, sauvegardes.   |
 
-### 7.1. Agent intelligent de planification
+### Flux technique cible
 
-Cet agent assistera les superviseurs dans la répartition des missions en tenant compte des disponibilités, des compétences, des horaires et de la localisation des travailleurs.
+Application mobile / portails web → authentification et API → services métier → PostgreSQL et stockage privé. Notifications et événements temps réel alimentent le planning et les discussions ; les tâches asynchrones traitent imports, photos, rapports et OCR.
 
-### 7.2. Optimisation des déplacements
+### Entités et relations principales
 
-Des algorithmes d'optimisation permettront de proposer des itinéraires efficaces entre les magasins afin de réduire les distances parcourues et les coûts associés.
+| **Domaine**    | **Entités logiques**                                                                                                                     |
+|----------------|------------------------------------------------------------------------------------------------------------------------------------------|
+| Identité       | organizations, users, memberships, partnerships, teams, permissions                                                                      |
+| Référentiel    | clients, routes, stores, route_stores, deliveries                                                                                        |
+| Planification  | weekly_work_patterns, unavailability_requests, service_requests, daily_schedules, store_services, service_assignments, schedule_versions |
+| Terrain        | store_visits, visit_photos, store_messages, operational_incidents, quality_issues                                                        |
+| Administration | work_sessions, breaks, mileage_logs, expense_claims, expense_receipts, timesheets, payroll_exports, training_assignments, audit_logs     |
 
-### 7.3. Analyse automatique des photos
+Une affectation relie service, travailleur, planning et ordre de passage ; visites, sessions, trajets et frais restent individuels. Clés étrangères et contraintes de portée à détailler.
 
-Des modèles de vision artificielle pourront assister les superviseurs dans :
+## 10. Sécurité, confidentialité et fiabilité
 
-- La reconnaissance des produits.
-- La détection des espaces vides.
-- La vérification des emplacements.
-- L'analyse de la conformité des planogrammes.
-- La comparaison des photos avant et après intervention.
-- L'identification des anomalies visibles.
+### Exigences proposées
 
-Les résultats nécessiteront une validation humaine lorsque le niveau de confiance sera insuffisant.
+- Authentification sécurisée, moindre privilège, séparation des organisations, autorisations par relation commerciale, équipe, route et magasin. Contrôles côté serveur et tests d’isolation ; aucune confiance dans les identifiants fournis par le client.
 
-### 7.4. Agent intelligent de reporting
+- Chiffrement en transit et au repos, stockage privé, liens temporaires, politique de conservation et suppression, sauvegardes testées, audit des accès et modifications.
 
-Cet agent analysera les données opérationnelles afin de générer des synthèses quotidiennes, hebdomadaires et mensuelles.
+- GPS activé uniquement pour les déplacements professionnels nécessaires ; exclure déplacements personnels, domicile et congés. Prévoir arrêt du suivi, transparence, correction et diagnostic de mesure incomplète.
 
-Il pourra notamment identifier les incidents récurrents, les missions non réalisées et les tendances opérationnelles.
+- Synchronisation hors connexion : identifiants d’événements uniques, reprises idempotentes, horodatage et résolution des conflits ; file locale protégée et téléversements réessayables.
 
-### 7.5. Assistant conversationnel
+- Validation des imports et fichiers, limites de taille, contrôles de type, journalisation sans données sensibles, gestion des incidents de sécurité et révocation des accès.
 
-Un assistant IA permettra aux superviseurs et aux travailleurs d'interroger les informations professionnelles auxquelles ils sont autorisés à accéder.
+### Risques techniques particuliers
 
-Exemples de questions :
+Le GPS en arrière-plan peut être interrompu par le système mobile, la batterie, les permissions ou la fermeture forcée. Tester sur appareils réels Android/iOS, vérifier les distances et prévoir une correction de trajet documentée ; ne pas présenter une mesure incomplète comme exacte.
 
-- Quels magasins n'ont pas encore été visités aujourd'hui ?
-- Combien d'heures ont été travaillées cette semaine ?
-- Quels magasins présentent des ruptures de stock récurrentes ?
-- Quel est mon prochain magasin ?
-- Quelles sont les instructions relatives à cette mission ?
+### Cadre de confidentialité à valider
 
-### 7.6. Détection des anomalies
+Avant un pilote, déterminer avec les parties les responsabilités, finalités, durée de conservation, hébergement, accès, transfert et traitement des renseignements personnels. Faire valider la conformité aux obligations applicables au Québec (dont la Loi 25), les clauses de confidentialité et de propriété intellectuelle, ainsi que les autorisations d’utilisation des photos, fichiers et données. Ce dossier n’est pas un avis juridique.
 
-Des mécanismes intelligents pourront signaler les incohérences dans les feuilles de temps, les déplacements et les rapports.
+Développer avec données synthétiques et matériel personnel, hors temps de travail ; aucun accès aux systèmes de production, import de données internes ou entraînement IA sans autorisation explicite. Aucun classement disciplinaire automatique à partir des alertes ou photos.
 
-Ces alertes serviront à faciliter la vérification humaine et ne constitueront pas automatiquement des décisions disciplinaires.
+## 11. Modèle économique et budget
 
-## 8. Proposition de collaboration avec Umanico
+Modèle proposé : abonnement B2B par travailleur actif, facturé à l’agence ou au client opérationnel selon le contrat. Umanico serait le premier prospect ; Coca-Cola pourrait bénéficier d’accès opérationnels autorisés ou devenir client distinct après accord. MerchGo ne facture pas les heures des marchandiseurs.
 
-Umanico constitue le premier partenaire potentiel de MerchGo Technologies.
+| **Forfait (H)** | **Prix / actif / mois** | **Périmètre indicatif**                              |
+|-----------------|-------------------------|------------------------------------------------------|
+| Essentiel       | 9 \$                    | Planning, communication, photos, IN/OUT              |
+| Pro             | 15 \$                   | Essentiel + temps, GPS, dépenses et rapports         |
+| Entreprise      | 25 \$                   | Pro + intégrations, assistance et fonctions avancées |
 
-L'objectif de cette collaboration serait de développer et de tester une solution répondant aux besoins réels de ses équipes de merchandising.
+Tarifs hypothétiques en CAD, non validés ; définir utilisateur actif, minimum contractuel, SLA, stockage et politique d’intégration. Revenus complémentaires possibles : installation, formation, support premium, modules IA et intégrations.
 
-MerchGo Technologies ne se positionnera pas initialement comme une agence de placement concurrente, mais comme un fournisseur de solutions technologiques.
+| **Actifs à 15 \$/mois** | **MRR (CAD)** | **ARR (CAD)** |
+|-------------------------|---------------|---------------|
+| 50                      | 750 \$        | 9 000 \$      |
+| 100                     | 1 500 \$      | 18 000 \$     |
+| 250                     | 3 750 \$      | 45 000 \$     |
+| 500                     | 7 500 \$      | 90 000 \$     |
+| 1 000                   | 15 000 \$     | 180 000 \$    |
 
-### Responsabilités de MerchGo Technologies
+### Budget initial hypothétique (CAD)
 
-- Concevoir et développer la plateforme.
-- Assurer son hébergement et sa maintenance.
-- Former les utilisateurs.
-- Fournir un support technique.
-- Intégrer les améliorations nécessaires.
-- Assurer la sécurité technique de la solution.
+| **Poste**                                 | **Montant** |
+|-------------------------------------------|-------------|
+| Formalités, juridique et conformité       | 4 000 \$    |
+| Prototype, domaine et équipements de test | 1 700 \$    |
+| Infrastructure et API                     | 2 200 \$    |
+| Prospection et imprévus                   | 2 500 \$    |
+| Total                                     | 10 400 \$   |
 
-### Responsabilités proposées à Umanico
+Hypothèse de développement par le fondateur, hors rémunération, embauches, taxes et intégrations complexes. Les revenus sont bruts avant coûts ; aucun effectif réel, devis ou contrat n’est supposé connu.
 
-- Participer à l'identification des besoins opérationnels.
-- Désigner une équipe pilote.
-- Fournir des retours sur l'utilisation de la plateforme.
-- Valider les processus métiers.
-- Autoriser, dans un cadre contractuel, les données nécessaires au projet pilote.
-- Évaluer les bénéfices opérationnels de la solution.
+## 12. Feuille de route MVP et critères de recette
 
-### Projet pilote
+| **Phase (P)**      | **Durée indicative** | **Livrables**                                                                                                                                               |
+|--------------------|----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 0 — Cadrage        | 2 semaines           | Entretiens, données autorisées, règles opérationnelles et administratives, périmètre pilote.                                                                |
+| 1 — Conception     | 2 semaines           | Prototype, parcours, maquette des droits, modèle de données et backlog.                                                                                     |
+| 2 — MVP opérations | 6 semaines           | Comptes, routes, magasins, import planning, Alpha List, OVER, disponibilités, affectations ordonnées, notifications, IN/OUT, photos, messages et incidents. |
+| 3 — Administration | 4 à 6 semaines       | Punch In/Out, pauses, GPS, tickets, exports ; prototype OCR ; formation de terrain.                                                                         |
+| 4 — Pilote         | 4 semaines           | Tests terrain, formation utilisateurs, comparaison avec outils existants, corrections.                                                                      |
+| 5 — Évolution      | Après pilote         | Intégrations, analyses avancées, IA, optimisation, extension multi-clients.                                                                                 |
 
-Un premier projet pilote pourrait être organisé avec :
+### Critères de recette prioritaires
 
-- 5 à 10 marchandiseurs.
-- Un ou deux superviseurs.
-- Une sélection de magasins.
-- Une durée initiale de 30 jours.
-- Un ensemble limité de fonctionnalités.
+- Import d’un planning fictif : ordre et types OVER/Delivery préservés ; doublons ou erreurs signalés avant publication.
 
-Le pilote permettra de mesurer l'efficacité de la plateforme avant d'envisager un déploiement plus important.
+- Planning : plusieurs travailleurs par magasin, vue des collègues, disponibilité et changements versionnés ; notification ciblée.
 
-Les outils actuellement utilisés pourront être conservés pendant cette période afin de limiter les risques opérationnels.
+- Visite : IN/OUT individuels, photo rayon/réserve liée au magasin, incident et retour ultérieur conservés.
 
-## 9. Marché cible
+- Administration : pause et commentaire au Punch Out, km seulement entre magasins, ticket associé au travailleur ; export exact et corrections historisées.
 
-### 9.1. Clients prioritaires
+- Sécurité : accès hors périmètre refusés et événements hors connexion synchronisés sans doublon.
 
-- Agences de placement de personnel.
-- Entreprises spécialisées en merchandising.
-- Entreprises d'externalisation commerciale.
-- Agences de marketing terrain.
+Les durées supposent un périmètre maîtrisé et la disponibilité d’utilisateurs pilotes ; elles ne constituent ni engagement de livraison ni estimation contractuelle.
 
-### 9.2. Clients secondaires
+## 13. Partenariat pilote, indicateurs et risques
 
-- Fabricants de boissons.
-- Entreprises agroalimentaires.
-- Fournisseurs de produits de consommation.
-- Chaînes de supermarchés.
-- Distributeurs.
-- Commerces de détail.
+### Proposition de collaboration
 
-### 9.3. Entreprises potentiellement ciblées
+MerchGo propose un pilote réversible avec Umanico et des responsables Coca-Cola autorisés : 5 à 10 marchandiseurs, un Sales Executive, un ou deux représentants et un responsable paie, pendant 30 jours. Commencer par un prototype synthétique, puis un environnement pilote après autorisations. Maintenir les outils existants en parallèle au départ.
 
-- Umanico.
-- RDTS.
-- Coca-Cola.
-- PepsiCo.
-- Nestlé.
-- Danone.
-- Lassonde.
-- Metro.
-- IGA.
-- Walmart.
-- Loblaw.
-- Couche-Tard.
+| **Partie** | **Contribution envisagée (P)**                                                                                       |
+|------------|----------------------------------------------------------------------------------------------------------------------|
+| MerchGo    | Prototype, configuration, formation, support, sécurité, mesure des résultats et corrections.                         |
+| Umanico    | Sponsor administratif, responsables paie, exigences de remboursement, équipe pilote et validation des exports.       |
+| Coca-Cola  | Sponsor opérationnel, Sales Executive et représentants, validation du workflow et des accès aux données logistiques. |
 
-Ces entreprises représentent des prospects potentiels et non des partenaires commerciaux confirmés.
+### Indicateurs de réussite (objectifs à négocier)
 
-## 10. Proposition de valeur
+| **Indicateur**                   | **Méthode / cible hypothétique**                                                                       |
+|----------------------------------|--------------------------------------------------------------------------------------------------------|
+| Adoption                         | Utilisateurs actifs sur participants ; \> 80 %                                                         |
+| Centralisation des photos        | Proportion des visites pilotes avec photos accessibles ; viser 100 % des visites documentées           |
+| Temps administratif              | Mesure avant/après sur une semaine ; viser −30 %                                                       |
+| Temps de production des rapports | Mesure avant/après ; viser −50 %                                                                       |
+| Fiabilité                        | Écarts heures/km entre systèmes, imports erronés, incidents non livrés ; objectif fixé après référence |
 
-MerchGo Technologies se différenciera par sa spécialisation dans les opérations de merchandising et sa capacité à réunir plusieurs fonctionnalités métiers au sein d'une même plateforme.
+### Risques et mesures
 
-| Fonctionnalité | Valeur apportée |
-|---|---|
-| Centralisation des données | Réduction de la dispersion des informations |
-| Pointage numérique | Simplification du suivi des heures |
-| Gestion du kilométrage | Meilleure traçabilité des déplacements |
-| Gestion photographique | Organisation et recherche des preuves d'intervention |
-| Messagerie professionnelle | Centralisation des communications |
-| Planification | Amélioration de la coordination des équipes |
-| Rapports automatiques | Réduction des tâches administratives |
-| Intelligence artificielle | Assistance à l'analyse et au contrôle qualité |
-| Architecture multi-tenant | Commercialisation auprès de plusieurs organisations |
+Adoption : démonstration et pilote limité. GPS : tests et correction. Intégration : exports plutôt que dépendance API initiale. Confidentialité : accords et contrôle d’accès. Concurrence : comparer les besoins auprès des décideurs. Finances : limiter les coûts fixes avant contrat. Les objectifs ne sont pas des résultats obtenus.
 
-## 11. Modèle économique
+## 14. Questions ouvertes, sources et prochaines étapes
 
-MerchGo Technologies adoptera principalement un modèle SaaS B2B basé sur des abonnements mensuels ou annuels.
+### Points à confirmer avant le développement détaillé
 
-Les entreprises clientes paieront pour utiliser la plateforme en fonction du nombre de travailleurs actifs et des fonctionnalités sélectionnées.
+- Alpha List : rôle exact dans le planning, unités et sens de Dlv.Cube / \#SKU, cause des écarts d’horaires, mécanisme de partage et possibilité d’intégration.
 
-### Proposition de tarification initiale
+- Affectation : influence réelle des caisses/palettes, règles de capacité, périmètre route–travailleur et gestion des exceptions à l’ordre.
 
-| Fonctionnalités | Basic | Pro | Enterprise |
-|---|---|---|---|
-| Pointage | Oui | Oui | Oui |
-| Kilométrage | Oui | Oui | Oui |
-| Gestion des photos | Oui | Oui | Oui |
-| Communication | Oui | Oui | Oui |
-| Planification | Limitée | Oui | Oui |
-| Rapports avancés | Non | Oui | Oui |
-| Intelligence artificielle | Non | Limitée | Oui |
-| Intégrations personnalisées | Non | Non | Oui |
-| Prix mensuel par travailleur | 9 $ | 15 $ | 25 $ |
+- Administration : taux kilométrique, règles de pauses et d’attente, procédure de correction, frais admissibles, logiciel de paie et formats d’export.
 
-Les tarifs proposés constituent des hypothèses à valider lors de l'étude de marché.
+- Disponibilité/formation : destinataire du préavis, circuit de validation, durée et suivi du mentorat, règles en cas de véhicule partagé.
 
-### Sources de revenus complémentaires
+- Accès et qualité : personnes autorisées, politique de photos, durée de conservation, processus de correction et clôture des anomalies.
 
-- Frais d'installation et de configuration.
-- Formation des équipes.
-- Intégrations avec les systèmes existants.
-- Développement de fonctionnalités personnalisées.
-- Modules avancés d'intelligence artificielle.
-- Support technique premium.
-- Contrats annuels de licence.
+- Commercial : décideurs, budget, contrat, propriété intellectuelle, responsabilité des données, critères d’acceptation du pilote.
 
-### Exemple de revenus récurrents
+### Sources et niveau de preuve
 
-Sur la base d'un abonnement hypothétique de 15 $ par travailleur et par mois :
+Source primaire : échanges avec Mamadou Saliou Diallo sur les pratiques de son équipe, consolidés au 29 décembre 2026. Sources documentaires : extraits et statistiques des fichiers « Horaire 29 dec .xlsx » (deux feuilles) et « Copie de Montreal Alpha List Dec 29 BK.xlsx » (Sheet1), analysés plus tôt dans la conversation. Les données originales n’ont pas été reproduites ni réanalysées pour ce dossier.
 
-| Utilisateurs actifs | Revenus mensuels | Revenus annuels |
-|---|---:|---:|
-| 50 | 750 $ | 9 000 $ |
-| 100 | 1 500 $ | 18 000 $ |
-| 250 | 3 750 $ | 45 000 $ |
-| 500 | 7 500 $ | 90 000 $ |
-| 1 000 | 15 000 $ | 180 000 $ |
-| 5 000 | 75 000 $ | 900 000 $ |
-| 10 000 | 150 000 $ | 1 800 000 $ |
+Aucun entretien avec les décideurs, accès aux systèmes, audit de marché, test GPS, devis fournisseur ou accord contractuel n’a été réalisé. Les caractéristiques futures sont des propositions et les estimations commerciales des hypothèses.
 
-Ces montants représentent des simulations de chiffre d'affaires brut, avant les dépenses d'exploitation, les taxes et les impôts.
+### Prochaines décisions
 
-## 12. Architecture technique
+1\. Valider ce dossier avec le porteur. 2. Préparer une maquette et une démonstration synthétique. 3. Rencontrer Umanico et obtenir l’autorisation de solliciter les interlocuteurs Coca-Cola. 4. Définir un cahier des charges détaillé, le pilote et les critères contractuels de réussite.
 
-La plateforme reposera sur une architecture modulaire, sécurisée et évolutive.
-
-| Composant | Technologie envisagée |
-|---|---|
-| Application mobile | React Native et Expo |
-| Application web | Next.js et TypeScript |
-| Backend | Python et FastAPI |
-| Base de données | PostgreSQL |
-| Services backend | Supabase |
-| Authentification | Supabase Auth |
-| Stockage des photos | Google Cloud Storage |
-| Géolocalisation | Google Maps Platform |
-| Messagerie temps réel | Supabase Realtime |
-| Notifications | Firebase Cloud Messaging / Expo |
-| Optimisation des itinéraires | Google OR-Tools |
-| Intelligence artificielle | Gemini et Google ADK |
-| Vision artificielle | PyTorch, YOLO et OpenCV |
-| Hébergement | Google Cloud Run |
-| Facturation | Stripe |
-| Conteneurisation | Docker |
-| CI/CD | GitHub Actions |
-| Surveillance | Google Cloud Monitoring |
-| Tests | Pytest et Playwright |
-
-Les technologies définitives seront sélectionnées après validation des besoins, des coûts et des contraintes d'intégration.
-
-## 13. Sécurité et protection des données
-
-La plateforme traitera des renseignements professionnels et personnels nécessitant des mesures de protection appropriées.
-
-Les dispositions envisagées comprennent :
-
-- Authentification sécurisée.
-- Gestion des accès selon les rôles.
-- Isolation des données entre les entreprises.
-- Chiffrement des communications.
-- Protection des données stockées.
-- Journalisation des accès.
-- Sauvegardes régulières.
-- Politique de conservation des données.
-- Gestion des incidents de sécurité.
-- Limitation de la collecte des données GPS.
-- Évaluation des facteurs relatifs à la vie privée lorsque requise.
-- Respect des obligations applicables de la Loi 25 du Québec.
-
-La propriété du logiciel, les responsabilités relatives aux données et les conditions d'utilisation seront définies contractuellement.
-
-## 14. Plan de réalisation
-
-### Phase 1 — Étude des besoins
-
-Durée estimée : 2 semaines.
-
-- Analyse des processus actuels.
-- Entretiens avec les marchandiseurs.
-- Entretiens avec les superviseurs.
-- Identification des outils existants.
-- Analyse des difficultés opérationnelles.
-- Définition des exigences fonctionnelles.
-
-### Phase 2 — Conception du produit
-
-Durée estimée : 2 semaines.
-
-- Conception des interfaces.
-- Réalisation des maquettes Figma.
-- Modélisation de la base de données.
-- Définition de l'architecture technique.
-- Conception des parcours utilisateurs.
-- Préparation du cahier des charges.
-
-### Phase 3 — Développement du MVP
-
-Durée estimée : 6 semaines.
-
-- Authentification.
-- Gestion des utilisateurs.
-- Gestion des organisations.
-- Gestion des magasins.
-- Gestion des missions.
-- Pointage numérique.
-- Gestion des photos.
-- Tableau de bord superviseur.
-- Rapports simples.
-
-### Phase 4 — Fonctionnalités complémentaires
-
-Durée estimée : 4 semaines.
-
-- Suivi du kilométrage.
-- Messagerie professionnelle.
-- Notifications avancées.
-- Gestion des incidents.
-- Export des données.
-- Amélioration des tableaux de bord.
-
-### Phase 5 — Projet pilote
-
-Durée estimée : 4 semaines.
-
-- Formation des utilisateurs.
-- Déploiement auprès d'une équipe limitée.
-- Collecte des retours.
-- Correction des anomalies.
-- Évaluation des performances.
-- Validation des processus opérationnels.
-
-### Phase 6 — Commercialisation
-
-- Signature des premiers contrats.
-- Déploiement progressif.
-- Développement du support client.
-- Prospection de nouvelles agences.
-- Amélioration continue du produit.
-
-### Phase 7 — Intelligence artificielle
-
-- Optimisation des horaires.
-- Optimisation des déplacements.
-- Analyse photographique.
-- Agents intelligents.
-- Rapports prédictifs.
-- Assistance conversationnelle.
-
-## 15. Indicateurs de performance
-
-La réussite du projet sera évaluée à partir d'indicateurs mesurables.
-
-| Indicateur | Objectif initial proposé |
-|---|---|
-| Adoption par les utilisateurs pilotes | Supérieure à 80 % |
-| Centralisation des photos des missions pilotes | 100 % |
-| Réduction du temps de production des rapports | 50 % |
-| Réduction du temps administratif | 30 % |
-| Satisfaction des utilisateurs | Supérieure à 85 % |
-| Réduction des erreurs de pointage | À mesurer |
-| Réduction des déplacements inutiles | À mesurer |
-| Disponibilité de la plateforme | 99,9 % à terme |
-
-Ces objectifs devront être ajustés après l'établissement d'une situation de référence avec l'entreprise partenaire.
-
-## 16. Analyse SWOT
-
-### Forces
-
-- Connaissance pratique du métier de marchandiseur.
-- Compétences en développement informatique.
-- Formation universitaire en informatique et intelligence artificielle.
-- Identification d'un besoin opérationnel concret.
-- Spécialisation dans le merchandising.
-- Possibilité de développer une solution évolutive.
-
-### Faiblesses
-
-- Entreprise en phase de création.
-- Absence initiale de clients confirmés.
-- Ressources financières et humaines limitées.
-- Complexité du développement de certaines fonctionnalités.
-- Nécessité de valider les besoins des superviseurs.
-
-### Opportunités
-
-- Digitalisation des opérations de terrain.
-- Développement des solutions SaaS.
-- Automatisation des tâches administratives.
-- Intégration de l'intelligence artificielle.
-- Commercialisation auprès de plusieurs agences.
-- Expansion à l'échelle canadienne et internationale.
-
-### Menaces
-
-- Concurrence des logiciels existants.
-- Résistance au changement.
-- Contraintes réglementaires.
-- Risques liés à la protection des données.
-- Difficultés d'intégration avec les systèmes existants.
-- Cycles de vente potentiellement longs auprès des grandes entreprises.
-
-## 17. Budget prévisionnel de démarrage
-
-En supposant que le développement initial soit principalement réalisé par le fondateur.
-
-| Poste de dépenses | Budget estimatif |
-|---|---:|
-| Immatriculation et formalités | 500 $ |
-| Conception et prototypage | 500 $ |
-| Hébergement et infrastructure initiale | 1 200 $ |
-| Services API et géolocalisation | 1 000 $ |
-| Nom de domaine et site internet | 200 $ |
-| Tests et équipements | 1 000 $ |
-| Accompagnement juridique | 2 000 $ |
-| Sécurité et conformité initiales | 1 500 $ |
-| Marketing et prospection | 1 000 $ |
-| Réserve pour imprévus | 1 500 $ |
-| **Budget total estimatif** | **10 400 $ CAD** |
-
-Ce budget constitue une estimation préliminaire. Il ne comprend pas la rémunération du fondateur, le recrutement de développeurs, les coûts d'intégration complexes ni les dépenses d'un déploiement à grande échelle.
-
-## 18. Profil du porteur de projet
-
-Mamadou Saliou Diallo dispose d'une formation de maîtrise en informatique à l'Université de Montréal, ainsi que de compétences en développement logiciel, intelligence artificielle, traitement des données et déploiement d'applications cloud.
-
-Son expérience professionnelle dans le merchandising chez Coca-Cola par l'intermédiaire d'Umanico lui permet de comprendre les réalités opérationnelles du secteur, les besoins des travailleurs et les limites potentielles des outils actuellement utilisés.
-
-Cette double expertise, technique et opérationnelle, constitue un avantage pour concevoir une solution adaptée aux besoins du terrain.
-
-## 19. Vision stratégique à long terme
-
-MerchGo Technologies ambitionne de devenir un acteur de référence dans la digitalisation des opérations de merchandising.
-
-Son développement reposera sur quatre axes stratégiques.
-
-### Axe 1 — MerchGo Technologies
-
-Développement d'une plateforme centralisée de gestion des équipes de merchandising, avec Umanico comme premier partenaire potentiel.
-
-### Axe 2 — MerchGo SaaS
-
-Commercialisation de la plateforme auprès d'autres agences de placement, entreprises de merchandising et distributeurs.
-
-### Axe 3 — MerchGo AI
-
-Développement de solutions avancées d'intelligence artificielle pour l'analyse des rayons, l'optimisation des opérations et l'assistance aux superviseurs.
-
-### Axe 4 — MerchGo Marketplace
-
-Création éventuelle d'une plateforme de merchandising à la demande inspirée du modèle de Goodjob, permettant aux entreprises de commander des prestations de merchandising auprès d'un réseau de travailleurs qualifiés.
-
-Cette diversification sera étudiée en tenant compte des engagements commerciaux conclus avec les partenaires de MerchGo Technologies.
-
-## 20. Mission, vision et valeurs
-
-### Mission
-
-Simplifier et moderniser la gestion des opérations de merchandising grâce à des solutions numériques centralisées, accessibles et intelligentes.
-
-### Vision
-
-Devenir une plateforme technologique de référence pour la gestion des équipes de merchandising au Canada et à l'international.
-
-### Valeurs
-
-- Innovation.
-- Simplicité.
-- Transparence.
-- Fiabilité.
-- Sécurité.
-- Respect des travailleurs.
-- Excellence opérationnelle.
-- Amélioration continue.
-
-## 21. Conclusion
-
-MerchGo Technologies est un projet entrepreneurial qui répond à un besoin concret de centralisation et de modernisation des opérations de merchandising.
-
-En réunissant le pointage, le kilométrage, les missions, les photos, la communication et les rapports au sein d'une plateforme unique, le projet ambitionne d'améliorer l'efficacité des travailleurs et des superviseurs tout en réduisant la complexité administrative.
-
-Une première collaboration avec Umanico permettrait de valider la solution dans un environnement opérationnel réel, avant d'envisager sa commercialisation auprès d'autres entreprises.
-
-L'intégration progressive de l'intelligence artificielle permettra ensuite de renforcer la proposition de valeur et de positionner MerchGo Technologies comme une entreprise innovante dans le secteur de la grande distribution.
-
-**MerchGo Technologies**
-
-*Centraliser. Automatiser. Optimiser.*
-
-*Une seule plateforme pour toutes vos opérations de merchandising.*
+MerchGo Technologies — Centraliser. Automatiser. Optimiser.
