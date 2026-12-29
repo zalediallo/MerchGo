@@ -2,7 +2,7 @@
 
 ### Plateforme intelligente de centralisation et de gestion des opérations de merchandising
 
-**Porteur du projet :** Mamadou Saliou Diallo  
+**Porteur du projet :** Mohameth Ba, Mamadou Saliou Diallo 
 **Secteur :** Technologies, SaaS B2B, intelligence artificielle et grande distribution  
 **Zone de lancement :** Québec, Canada  
 **Partenaire potentiel :** Umanico  
