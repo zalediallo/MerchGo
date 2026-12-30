@@ -1,7 +1,7 @@
 # MerchGo Technologies — Cahier des charges technique
 
 > **Version :** 1.0 — 29 décembre 2026  
-> **Porteur :** Mamadou Saliou Diallo  
+> **Porteur :** Mohameth Ba, Mamadou Saliou Diallo  
 > **Statut :** architecture de référence proposée, à valider avant implémentation et pilote  
 > **Documents de référence :** dossier de projet v1.0 et cahier des charges fonctionnel v1.0  
 > **Périmètre :** SaaS B2B collaboratif pour le merchandising ; Umanico et Coca-Cola sont des partenaires potentiels, pas des clients confirmés.
