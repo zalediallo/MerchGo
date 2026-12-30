@@ -1,7 +1,7 @@
 # MerchGo Technologies — Cahier des charges fonctionnel
 
 > **Version :** 1.0 — 29 décembre 2026  
-> **Porteur :** Mamadou Saliou Diallo  
+> **Porteur :** Mohameth Ba, Mamadou Saliou Diallo  
 > **Statut :** proposition à valider avec les parties prenantes  
 > **Marché initial :** Québec, Canada  
 > **Partenaires envisagés :** Umanico et Coca-Cola (aucun accord confirmé)  
