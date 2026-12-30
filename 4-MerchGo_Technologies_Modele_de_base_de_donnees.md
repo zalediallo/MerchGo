@@ -1,7 +1,7 @@
 # MerchGo Technologies — Modèle de base de données
 
 **Version :** 1.0 — 29 décembre 2026  
-**Porteur :** Mamadou Saliou Diallo  
+**Porteur :** Mohameth Ba, Mamadou Saliou Diallo  
 **Statut :** proposition de conception à valider avant migrations et pilote  
 **SGBD cible :** PostgreSQL (Supabase) ; API FastAPI ; médias dans Supabase Storage  
 **Références internes :** dossier de projet v1.0, cahiers des charges fonctionnel et technique v1.0.
